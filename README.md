@@ -1,2 +1,2 @@
-<img width="640" height="360" alt="1000016174" src="https://github.com/user-attachments/assets/bfa2bbb9-63dd-46f6-a99b-8ab8e9d9d739" />
-
+<img width="498" height="280" alt="1000016947" src="https://github.com/user-attachments/assets/7df5de16-6dcf-4d49-afc6-da747e9f3810" />
+        ⋆.˚໑ ݁༝ ۫ ⋆.˚໑ ݁༝ ۫ ׅׅ
